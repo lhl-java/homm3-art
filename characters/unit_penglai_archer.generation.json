@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "hero_spring_caishen.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "90ee455cb573e736aaa65ed0a448b36656b5ab5d17f1db647904124c48d96396",
+  "output_file": "art/characters/unit_penglai_archer.png",
+  "generated_at": "2026-12-18T07:11:55.058672+00:00"
+}

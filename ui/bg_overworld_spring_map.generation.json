@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "bg_hex_battle_spring_sanctuary.png"
+  ],
+  "transparent_background": false,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "b3e11acd943938fb90167c984427c2b733dac5cf9e143f8f36b347adeccef2c3",
+  "output_file": "art/ui/bg_overworld_spring_map.png",
+  "generated_at": "2026-12-18T07:11:58.046012+00:00"
+}

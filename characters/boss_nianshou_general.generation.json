@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "hero_spring_caishen.png",
+    "pet_golden_toad_spring.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "542c37023bacdca67afe3626f5f2f43528b51e7c800de43c143f6f0e56851b45",
+  "output_file": "art/characters/boss_nianshou_general.png",
+  "generated_at": "2026-12-18T07:11:56.953734+00:00"
+}

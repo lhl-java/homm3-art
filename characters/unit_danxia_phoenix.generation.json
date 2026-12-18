@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png",
+    "pet_golden_toad_spring.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "c2aff4e0e9719741fd307714a32896e12e8d0321afc0edab3b685ca45487eccc",
+  "output_file": "art/characters/unit_danxia_phoenix.png",
+  "generated_at": "2026-12-18T07:11:53.106944+00:00"
+}
