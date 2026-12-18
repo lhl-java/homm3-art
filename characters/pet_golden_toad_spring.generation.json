@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "6945cd4354f2193bd0a396a2f772a70b5e3550207d8be1e04395f722a9b2d775",
+  "output_file": "art/characters/pet_golden_toad_spring.png",
+  "generated_at": "2026-12-18T05:01:39.733835+00:00"
+}

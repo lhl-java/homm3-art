@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "05_battle_scene_2560x1080.png"
+  ],
+  "transparent_background": false,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "3ae5dbf4ab94223c3cc70f9ba97d14cd6f12273fa757e45223651106a64ec7dd",
+  "output_file": "art/ui/bg_hex_battle_spring_sanctuary.png",
+  "generated_at": "2026-12-18T05:01:42.836022+00:00"
+}

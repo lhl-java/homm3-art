@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png",
+    "pack_festival_bundle.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "aebe4424d23c68b4f5391e999b53973d2fcb9cbceb171f336f8a4b323f3f040d",
+  "output_file": "art/characters/hero_spring_caishen.png",
+  "generated_at": "2026-12-18T05:01:37.719614+00:00"
+}
