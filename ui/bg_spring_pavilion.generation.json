@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "qdao_battle_arena_forest_bridge_2560x1080_v1.png",
+    "bg_hex_battle_spring_sanctuary.png"
+  ],
+  "transparent_background": false,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "9aa731d32fb7cb02ab2d58e7c803efa3afa0b220d78b1dde5771b57e9618c2e4",
+  "output_file": "art/ui/bg_spring_pavilion.png",
+  "generated_at": "2026-12-18T13:03:25.100109+00:00"
+}

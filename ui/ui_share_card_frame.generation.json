@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "qdao_battle_arena_forest_bridge_2560x1080_v1.png",
+    "bg_overworld_spring_map.png"
+  ],
+  "transparent_background": false,
+  "width": 1280,
+  "height": 720,
+  "sha256": "84fcbc6897c4a4d58cac75496f2af6e4b82dd5102cec33ce6c1025a0f072ad6e",
+  "output_file": "art/ui/ui_share_card_frame.png",
+  "generated_at": "2026-12-18T13:03:23.509710+00:00"
+}

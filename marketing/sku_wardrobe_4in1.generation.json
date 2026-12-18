@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "pack_festival_bundle.png",
+    "bundle_spring_fortune_set.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "b4c5f315b52da1662c795563798ac001157c3c2b79c8e5fd64f40431848386f5",
+  "output_file": "art/marketing/sku_wardrobe_4in1.png",
+  "generated_at": "2026-12-18T13:03:11.254869+00:00"
+}

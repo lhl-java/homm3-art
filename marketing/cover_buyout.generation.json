@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "hero_spring_caishen.png",
+    "bg_overworld_spring_map.png"
+  ],
+  "transparent_background": false,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "5575876984d876ce002fe2ecfd4167bd6697f6ca04ff9454f70db48dfbb36d18",
+  "output_file": "art/marketing/cover_buyout.png",
+  "generated_at": "2026-12-18T13:03:26.857613+00:00"
+}

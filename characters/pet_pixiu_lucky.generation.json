@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png",
+    "pet_golden_toad_spring.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "0602a3a4259d823d667788d7e6d9085dea328b233c0200966e18282f84c3d1a9",
+  "output_file": "art/characters/pet_pixiu_lucky.png",
+  "generated_at": "2026-12-18T13:02:57.207889+00:00"
+}

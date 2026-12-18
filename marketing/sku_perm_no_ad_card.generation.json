@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "pack_festival_bundle.png",
+    "bundle_spring_fortune_set.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "2644113f7328e6d18d42ff71278c05d235890e07ff586f311b3213f78e1f0757",
+  "output_file": "art/marketing/sku_perm_no_ad_card.png",
+  "generated_at": "2026-12-18T13:03:16.501870+00:00"
+}

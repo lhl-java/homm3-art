@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png",
+    "pet_golden_toad_spring.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "c5fc196edbd9543abefcf3a89267e53241397502e464ca71b776e4418d55ffb1",
+  "output_file": "art/characters/pet_jade_rabbit_default.png",
+  "generated_at": "2026-12-18T13:02:47.207552+00:00"
+}

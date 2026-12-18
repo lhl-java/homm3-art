@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "qdao_battle_arena_forest_bridge_2560x1080_v1.png",
+    "bg_overworld_spring_map.png"
+  ],
+  "transparent_background": false,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "2ed9c5e6209266b7a6153ac38633b265b76de3d37cd08e94b6519864666edaf8",
+  "output_file": "art/marketing/dlc_kunlun_realm.png",
+  "generated_at": "2026-12-18T13:03:28.192998+00:00"
+}

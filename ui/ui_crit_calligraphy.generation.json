@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "pack_festival_bundle.png",
+    "bundle_spring_fortune_set.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "57d9b9085b748e7a09c33250c74448dce58d0f34a0a2593cb81609397aebc077",
+  "output_file": "art/ui/ui_crit_calligraphy.png",
+  "generated_at": "2026-12-18T13:03:07.799668+00:00"
+}

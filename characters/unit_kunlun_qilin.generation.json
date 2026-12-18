@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generator": "nano-banana-3",
+  "channel": "antigravity-image-generator",
+  "quality": "max",
+  "style": "daoist-q-spring-festival",
+  "reference_images": [
+    "rigs_preview_Z1.png",
+    "unit_danxia_phoenix.png"
+  ],
+  "transparent_background": true,
+  "width": 512,
+  "height": 512,
+  "sha256": "a1a1debb69371c499661a35cec3cadea5a65ff66a0788c5976acad276abbb28a",
+  "output_file": "art/characters/unit_kunlun_qilin.png",
+  "generated_at": "2026-12-18T13:03:00.253557+00:00"
+}
